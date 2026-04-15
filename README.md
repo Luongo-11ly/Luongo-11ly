@@ -1,16 +1,18 @@
-## Hi there 👋
+# Ciao, sono Federico Luongo 👋
 
-<!--
-**Luongo-11ly/Luongo-11ly** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Trasformo idee complesse in prodotti digitali veloci, scalabili e intelligenti.**
 
-Here are some ideas to get you started:
+Lavoro principalmente con startup e PMI per sviluppare piattaforme web moderne e integrare l'Intelligenza Artificiale nei loro processi aziendali.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Il mio Stack Tecnologico
+* **Frontend:** React, Next.js, Tailwind CSS
+* **Backend & DB:** Node.js, Python, Supabase, PostgreSQL
+* **AI & Automazioni:** OpenAI API, LangChain, Zapier/Make
+* **DevOps:** GitHub Actions, Vercel, Docker
+
+### 💼 Cosa posso fare per te
+- Sviluppare MVP (Minimum Viable Product) in tempi record per testare la tua idea.
+- Creare chatbot AI personalizzati addestrati sui dati della tua azienda.
+- Costruire dashboard interne per gestire i tuoi dati aziendali.
+
+📫 **Parliamo del tuo prossimo progetto:** [fedeluongo36@gmail.com] 
